@@ -1,0 +1,32 @@
+# ║     AI Cash Flow Prediction System — Requirements           ║
+# ║     Install: pip install -r requirements.txt                ║
+# ╚══════════════════════════════════════════════════════════════╝
+
+# ── Web Framework ──────────────────────────────────────────────
+flask>=3.0.0
+
+# ── Machine Learning — Gradient Boosting ──────────────────────
+lightgbm>=4.0.0
+xgboost>=1.7.0
+
+# ── Machine Learning — Deep Learning ──────────────────────────
+torch>=2.0.0
+
+# ── Explainability ────────────────────────────────────────────
+shap>=0.44.0
+
+# ── Scikit-learn (scalers, metrics) ───────────────────────────
+scikit-learn>=1.3.0
+
+# ── Data Processing ───────────────────────────────────────────
+pandas>=2.0.0
+numpy>=1.24.0
+
+# ── Visualization (Colab dashboard) ───────────────────────────
+matplotlib>=3.7.0
+
+# ── Model Serialization ───────────────────────────────────────
+joblib>=1.3.0
+
+# ── Colab Interactive Widgets ─────────────────────────────────
+ipywidgets>=8.0.0gunicorn>=21.2.0
